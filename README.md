@@ -32,58 +32,58 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-10 by Central Bank of Turkmenistan — 48 rates. Updated 2026-12-10.</summary>
+<summary>Table as text: published 2026-12-11 by Central Bank of Turkmenistan — 48 rates. Updated 2026-12-11.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | TMT | reference | 0.953 |
-| AFN | TMT | reference | 0.052419 |
-| AMD | TMT | reference | 0.009791 |
-| AUD | TMT | reference | 2.3055 |
+| AED | TMT | reference | 0.9529 |
+| AFN | TMT | reference | 0.052293 |
+| AMD | TMT | reference | 0.0098 |
+| AUD | TMT | reference | 2.3016 |
 | AZN | TMT | reference | 2.0649 |
-| BYN | TMT | reference | 1.1577 |
-| CAD | TMT | reference | 2.4563 |
-| CHF | TMT | reference | 4.0964 |
-| CNY | TMT | reference | 0.5244 |
+| BYN | TMT | reference | 1.1609 |
+| CAD | TMT | reference | 2.4448 |
+| CHF | TMT | reference | 4.0835 |
+| CNY | TMT | reference | 0.5246 |
 | CZK | TMT | reference | 0.1555 |
 | DKK | TMT | reference | 0.5089 |
-| EGP | TMT | reference | 0.0648 |
-| EUR | TMT | reference | 3.8028 |
-| GBP | TMT | reference | 4.5598 |
-| GEL | TMT | reference | 1.3683 |
-| HKD | TMT | reference | 0.4471 |
-| ILS | TMT | reference | 1.0658 |
-| INR | TMT | reference | 0.037803 |
+| EGP | TMT | reference | 0.0646 |
+| EUR | TMT | reference | 3.8024 |
+| GBP | TMT | reference | 4.5609 |
+| GEL | TMT | reference | 1.3688 |
+| HKD | TMT | reference | 0.4469 |
+| ILS | TMT | reference | 1.0614 |
+| INR | TMT | reference | 0.037717 |
 | IQD | TMT | reference | 0.0023163 |
 | IRR | TMT | reference | 0.00000175 |
-| JPY | TMT | reference | 0.021719 |
+| JPY | TMT | reference | 0.021727 |
 | KGS | TMT | reference | 0.040023 |
-| KRW | TMT | reference | 0.0026512 |
+| KRW | TMT | reference | 0.0026505 |
 | KWD | TMT | reference | 11.3122 |
-| KZT | TMT | reference | 0.007457 |
-| MDL | TMT | reference | 0.1901 |
-| MKD | TMT | reference | 0.062123 |
+| KZT | TMT | reference | 0.007504 |
+| MDL | TMT | reference | 0.1902 |
+| MKD | TMT | reference | 0.061958 |
 | MMK | TMT | reference | 0.001672 |
-| MOP | TMT | reference | 0.4343 |
-| MRU | TMT | reference | 0.08578 |
-| MYR | TMT | reference | 0.8474 |
-| NOK | TMT | reference | 0.3555 |
+| MOP | TMT | reference | 0.4345 |
+| MRU | TMT | reference | 0.08567 |
+| MYR | TMT | reference | 0.846 |
+| NOK | TMT | reference | 0.356 |
 | PKR | TMT | reference | 0.012678 |
-| PLN | TMT | reference | 0.854 |
+| PLN | TMT | reference | 0.8541 |
 | QAR | TMT | reference | 0.9623 |
-| RON | TMT | reference | 0.711 |
-| RUB | TMT | reference | 0.042325 |
+| RON | TMT | reference | 0.7113 |
+| RUB | TMT | reference | 0.042481 |
 | SAR | TMT | reference | 0.9322 |
-| SEK | TMT | reference | 0.3383 |
-| SGD | TMT | reference | 2.7067 |
-| THB | TMT | reference | 0.103123 |
-| TJS | TMT | reference | 0.3792 |
+| SEK | TMT | reference | 0.3375 |
+| SGD | TMT | reference | 2.7077 |
+| THB | TMT | reference | 0.103367 |
+| TJS | TMT | reference | 0.3796 |
 | TRY | TMT | reference | 0.0685 |
-| TWD | TMT | reference | 0.106016 |
-| UAH | TMT | reference | 0.0775 |
+| TWD | TMT | reference | 0.105935 |
+| UAH | TMT | reference | 0.0773 |
 | USD | TMT | reference | 3.5 |
-| UZS | TMT | reference | 0.0002896 |
-| XDR | TMT | reference | 4.6789 |
+| UZS | TMT | reference | 0.0002892 |
+| XDR | TMT | reference | 4.6828 |
 
 </details>
 
